@@ -1,6 +1,6 @@
 plugins { id 'com.android.application' }
 android { namespace 'com.local.budget'; compileSdk 35
- defaultConfig { applicationId 'com.local.budget'; minSdk 26; targetSdk 35; versionCode 2; versionName '1.1' }
+ defaultConfig { applicationId 'com.local.budget'; minSdk 26; targetSdk 35; versionCode 3; versionName '1.2' }
  signingConfigs { release { storeFile file('../budget.jks'); storePassword 'budget-local'; keyAlias 'budget'; keyPassword 'budget-local' } }
  buildTypes { release { signingConfig signingConfigs.release; minifyEnabled false } }
  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
