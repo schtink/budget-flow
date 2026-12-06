@@ -1,4 +1,4 @@
-# Budget Flow 1.1 for Android
+# Budget Flow 1.2 for Android
 
 Private, offline cash-flow forecast. No network permission. Data is stored on-device; JSON backups are unencrypted, so keep them private.
 
