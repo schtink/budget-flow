@@ -1,4 +1,4 @@
-# Budget Flow 1.0 — initial Android source build
+# Budget Flow 1.1 for Android
 
 Private, offline cash-flow forecast. No network permission. Data is stored on-device; JSON backups are unencrypted, so keep them private.
 
@@ -13,4 +13,4 @@ Private, offline cash-flow forecast. No network permission. Data is stored on-de
 Add accounts with a balance and the date from which to start forecasting. Enter income as positive and expenses as negative. Tap a transaction to edit or delete an occurrence or series. Use Recurring to edit the original schedule. Hide past months without discarding their effect on balances. Use the menu to export/restore JSON backups.
 
 ## Limitations
-Source has not been compiled or tested on Android because the SDK/Gradle are unavailable in the authoring environment. Transfers generate paired entries but later edits are independent. No CSV import/export yet; manual entry and JSON backup are supported. Credit cards use negative balances for debt. Dates use YYYY-MM-DD. The UI uses native Android Java widgets and JSON persistence rather than Compose/Room. Same-day items follow insertion order. Test with dummy data before relying on forecasts. No bank connections.
+Transfers generate paired entries but later edits are independent. No CSV import/export yet; manual entry and JSON backup are supported. Credit cards use negative balances for debt. Dates use YYYY-MM-DD. The UI uses native Android Java widgets and JSON persistence rather than Compose/Room. Same-day items follow insertion order. No bank connections.
